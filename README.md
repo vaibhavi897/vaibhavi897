@@ -32,18 +32,6 @@
 
 <br/>
 
-<!-- ═══════════════════ 03 · STATUS ROW ═══════════════════ -->
-
-<div align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=vaibhavi897&label=PROFILE%20VIEWS&color=00F5D4&style=for-the-badge&labelColor=0D1117" alt="Profile views"/>
-  <a href="https://github.com/vaibhavi897?tab=repositories">
-    <img src="https://img.shields.io/badge/PUBLIC%20REPOS-15-00F5D4?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=white" alt="Public repos"/>
-  </a>
-  <img src="https://img.shields.io/badge/MUMBAI-INDIA-9D4EDD?style=for-the-badge&labelColor=0D1117&logo=googlemaps&logoColor=white" alt="Location"/>
-
-</div>
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider"/>
 </div>
