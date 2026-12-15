@@ -566,6 +566,4 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
     alt="footer"
   />
 
-  <sub><b>Thanks for scrolling this far.</b> &nbsp;·&nbsp; Built with far too much attention to the colour values.</sub>
-
 </div>
