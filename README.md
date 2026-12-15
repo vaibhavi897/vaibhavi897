@@ -336,31 +336,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
 <br/>
 
 
-<!-- ═══════════════════ 10 · SNAKE ═══════════════════ -->
-
-<h2 align="center">
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"/>
-  &nbsp;watch it eat my commits
-</h2>
-
-<div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/vaibhavi897/vaibhavi897/output/snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/vaibhavi897/vaibhavi897/output/snake.svg"
-    />
-    <img
-      alt="Contribution snake animation"
-      src="https://raw.githubusercontent.com/vaibhavi897/vaibhavi897/output/snake.svg"
-      width="100%"
-    />
-  </picture>
-</div>
-
 <!-- ═══════════════════ 11 · CURRENTLY ═══════════════════ -->
 
 <h2 align="center">
