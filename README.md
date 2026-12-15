@@ -281,13 +281,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
 
 <!-- ═══════════════════ 07 · GITHUB ANALYTICS ═══════════════════ -->
 
-<h2 align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="28"/>
-  &nbsp;the numbers
-</h2>
-
-<br/>
-
 <div align="center">
 
   <img
@@ -299,14 +292,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
     width="40%"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavi897&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=C9D1D9"
     alt="Most used languages"
-  />
-
-  <br/><br/>
-
-  <img
-    width="90%"
-    src="https://streak-stats.demolab.com?user=vaibhavi897&hide_border=true&background=0D1117&stroke=30363D&ring=00F5D4&fire=9D4EDD&currStreakLabel=00F5D4&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"
-    alt="Contribution streak"
   />
 
 </div>
