@@ -533,53 +533,7 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
   <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider"/>
 </div>
 
-<!-- ═══════════════════ 12 · PROFILES + CONNECT ═══════════════════ -->
-
-<!--
-┌───────────────────────────────────────────────────────────────────┐
-│  FILL IN: competitive-programming handles only.                   │
-│  Replace each YOUR_USERNAME below with the real handle, and        │
-│  delete the badge for any platform you don't use.                  │
-│  Not auto-filled: none of these live on your GitHub profile.       │
-└───────────────────────────────────────────────────────────────────┘
--->
-
-<h2 align="center">
-  <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="28"/>
-  &nbsp;coding profiles
-</h2>
-
-<div align="center">
-
-  <a href="https://leetcode.com/u/YOUR_USERNAME/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0D1117" alt="LeetCode"/>
-  </a>
-  <a href="https://www.geeksforgeeks.org/user/YOUR_USERNAME/">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=0D1117" alt="GeeksforGeeks"/>
-  </a>
-  <a href="https://www.codechef.com/users/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=0D1117" alt="CodeChef"/>
-  </a>
-  <a href="https://www.hackerrank.com/profile/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black&labelColor=0D1117" alt="HackerRank"/>
-  </a>
-  <a href="https://codeforces.com/profile/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0D1117" alt="Codeforces"/>
-  </a>
-  <a href="https://www.kaggle.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=0D1117" alt="Kaggle"/>
-  </a>
-
-  <br/><br/>
-
-  <!-- Uncomment once your LeetCode handle is in, then delete the placeholder above -->
-  <!--
-  <img src="https://leetcard.jacoblin.cool/YOUR_USERNAME?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0" width="70%" alt="LeetCode stats"/>
-  -->
-
-</div>
-
-<br/>
+<!-- ═══════════════════ 12 · CONNECT ═══════════════════ -->
 
 <h2 align="center">
   <img src="https://media.giphy.com/media/sIIhZliB2McAo/giphy.gif" width="28"/>
@@ -597,10 +551,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
   <a href="https://github.com/vaibhavi897">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub"/>
   </a>
-
-  <br/><br/>
-
-  <i>Open to internships, collaboration, and a good argument about system design.</i>
 
 </div>
 
