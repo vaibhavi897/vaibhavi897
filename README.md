@@ -32,11 +32,11 @@
 
 <br/>
 
-<!-- ═══════════════════ 05 · TECH ARSENAL ═══════════════════ -->
+<!-- ═══════════════════ 05 · TECH ═══════════════════ -->
 
 <h2 align="center">
   <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"/>
-  &nbsp;tech arsenal
+  &nbsp;tech
 </h2>
 
 <br/>
