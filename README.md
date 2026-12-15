@@ -32,10 +32,6 @@
 
 <br/>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider"/>
-</div>
-
 <!-- ═══════════════════ 05 · TECH ARSENAL ═══════════════════ -->
 
 <h2 align="center">
@@ -126,10 +122,6 @@
 </tr>
 </table>
 
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider"/>
 </div>
 
 <!-- ═══════════════════ 06 · FEATURED PROJECTS ═══════════════════ -->
@@ -287,10 +279,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
 
 </div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider"/>
-</div>
-
 <!-- ═══════════════════ 07 · GITHUB ANALYTICS ═══════════════════ -->
 
 <h2 align="center">
@@ -385,10 +373,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhavi897&bg_color=0D1117&color=00F5D4&line=9D4EDD&point=FFFFFF&area=true&area_color=9D4EDD&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
 -->
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider"/>
-</div>
-
 <!-- ═══════════════════ 10 · SNAKE ═══════════════════ -->
 
 <h2 align="center">
@@ -412,10 +396,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
       width="100%"
     />
   </picture>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider"/>
 </div>
 
 <!-- ═══════════════════ 11 · CURRENTLY ═══════════════════ -->
@@ -450,10 +430,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
 </tr>
 </table>
 
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider"/>
 </div>
 
 <!-- ═══════════════════ 12 · CONNECT ═══════════════════ -->
