@@ -350,28 +350,6 @@ Forecasts future demand with a **Weighted Moving Average** model — simple and 
 
 <br/>
 
-<!-- ═══════════════════ 09 · CONTRIBUTION GRAPH ═══════════════════ -->
-
-<h3 align="center">· contribution graph ·</h3>
-
-<div align="center">
-  <a href="https://github.com/vaibhavi897">
-    <img
-      width="92%"
-      src="https://ghchart.rshah.org/00F5D4/vaibhavi897"
-      alt="Vaibhavi's contribution chart"
-    />
-  </a>
-</div>
-
-<!--
-  NOTE — github-readme-activity-graph was intentionally left out.
-  Its public Vercel instance currently returns HTTP 402 (quota exhausted)
-  for every user. ghchart above is a stable substitute. If the service
-  recovers, or you self-host it, this is the line:
-
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhavi897&bg_color=0D1117&color=00F5D4&line=9D4EDD&point=FFFFFF&area=true&area_color=9D4EDD&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
--->
 
 <!-- ═══════════════════ 10 · SNAKE ═══════════════════ -->
 
